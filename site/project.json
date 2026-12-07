@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/todo-app",
+  "branch": "main",
+  "title": "To-Do App",
+  "description": "To-do list in the browser: add tasks with Enter, check them off, remove them, and keep them saved between visits.",
+  "accent": "#087f5b",
+  "app": "https://sairohitp.github.io/todo-app/"
+}
